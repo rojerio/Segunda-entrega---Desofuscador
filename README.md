@@ -1,4 +1,4 @@
-# Módulo 2: Decodificação de Tokens (Desofuscador)
+# Módulo 2: Decodificação de Tokens (Desofuscador) - Feito por: Renan de Oliveira Jussiani / curso: ADS 
 
 Este projeto faz parte do desenvolvimento de um **Desofuscador de Strings**. O Módulo 2 é responsável por receber uma lista encadeada de strings (gerada pelo Módulo 1) e processar cada elemento para converter códigos ofuscados em caracteres legíveis.
 
